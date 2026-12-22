@@ -1,8 +1,13 @@
 # Health dataset- Power BI project
 
+## Table of content
 [Project Objective](#project-objective)
 
 [Process](#process)
+
+[Final conclusion](#final-conclusion)
+
+[Dashboard](#dashboard)
 ## Project Objective
 
 The objective of this project is to analyze health dataset using power BI to identify healthcare trends, examine patient information, evaluate treatment outcomes and understand health care cost across different regions.
